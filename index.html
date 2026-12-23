@@ -1,1 +1,158 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101b17">
+<title>Technology Portfolio | Их Заяат Хувьсал</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+background:#0b1210;color:#fff;min-height:100vh;
+}
+header{
+padding:22px 18px;text-align:center;
+border-bottom:1px solid #293a30;
+background:linear-gradient(135deg,#13241b,#0b1210);
+}
+.logo{color:#d8b76a;font-size:12px;letter-spacing:4px}
+h1{font-size:clamp(27px,6vw,43px);margin:15px 0 8px}
+.gold{color:#d8b76a}
+.subtitle{color:#a8b5ac;font-size:13px}
+main{max-width:1050px;margin:auto;padding:30px 18px}
+.intro{text-align:center;margin-bottom:30px}
+.intro h2{font-size:23px;margin-bottom:9px}
+.intro p{color:#9ca9a0;font-size:14px;line-height:1.6}
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:16px;
+}
+.card{
+background:linear-gradient(145deg,#192820,#101a15);
+border:1px solid #304438;
+border-radius:17px;padding:22px;
+transition:.25s;
+}
+.card:hover{border-color:#d8b76a;transform:translateY(-3px)}
+.number{color:#d8b76a;font-size:12px;letter-spacing:2px}
+.icon{font-size:29px;margin:16px 0}
+.card h3{font-size:21px;margin-bottom:10px}
+.card p{color:#aebbb1;font-size:13px;line-height:1.7;min-height:65px}
+.status{
+display:inline-block;margin:15px 0;
+padding:6px 10px;border-radius:20px;
+background:#29372e;color:#d8c18b;font-size:11px;
+}
+.btn{
+display:block;text-align:center;
+background:#d8b76a;color:#152019;
+text-decoration:none;font-weight:700;
+padding:12px;border-radius:9px;font-size:13px;
+}
+.btn.disabled{background:#35443a;color:#bdc7be}
+footer{
+text-align:center;padding:30px 15px;
+border-top:1px solid #293a30;
+color:#819087;font-size:12px;line-height:2;
+}
+</style>
+</head>
+<body>
 
+<header>
+<div class="logo">ИХ ЗАЯАТ ХУВЬСАЛ ХХК</div>
+<h1>TECHNOLOGY <span class="gold">PORTFOLIO</span></h1>
+<p class="subtitle">Зургаан инновац · Нэг технологийн ирээдүй</p>
+</header>
+
+<main>
+<section class="intro">
+<h2>Манай <span class="gold">6 бүтээгдэхүүн</span></h2>
+<p>
+AI болон дижитал технологид суурилсан
+шинэлэг шийдлүүдтэй танилцана уу.
+</p>
+</section>
+
+<section class="grid">
+
+<div class="card">
+<div class="number">01 / SAFETY</div>
+<div class="icon">🆘</div>
+<h3>SPEED</h3>
+<p>Шуурхай тусламж, SOS дохиолол,
+байршил тогтоох, иргэдийн аюулгүй байдлын платформ.</p>
+<span class="status">Prototype / DEMO</span>
+<a class="btn" href="https://speed-app-tce6.netlify.app">DEMO үзэх ↗</a>
+</div>
+
+<div class="card">
+<div class="number">02 / FINANCE</div>
+<div class="icon">💳</div>
+<h3>FINMATCH</h3>
+<p>Санхүүжилт, хөрөнгө оруулалт,
+санхүүгийн боломжийг холбох ухаалаг платформ.</p>
+<span class="status">Prototype / DEMO</span>
+<a class="btn" href="#" onclick="return unavailable()">DEMO үзэх ↗</a>
+</div>
+
+<div class="card">
+<div class="number">03 / CULTURE</div>
+<div class="icon">📜</div>
+<h3>ЦАХИМ ТҮҮХ</h3>
+<p>Монголын түүх, өв соёл, түүхэн баримт,
+мэдээллийг нэгтгэсэн дижитал платформ.</p>
+<span class="status">Prototype / DEMO</span>
+<a class="btn" href="#" onclick="return unavailable()">DEMO үзэх ↗</a>
+</div>
+
+<div class="card">
+<div class="number">04 / AGRICULTURE</div>
+<div class="icon">🐎</div>
+<h3>ЭРДЭНЭТ СҮРЭГ</h3>
+<p>AI камераар мал тоолох, малын бүртгэл,
+малчдын мэдээллийн нэгдсэн систем.</p>
+<span class="status">Prototype / DEMO</span>
+<a class="btn" href="https://erdenet-sureg-herd-harmony.lovable.app">DEMO үзэх ↗</a>
+</div>
+
+<div class="card">
+<div class="number">05 / E-COMMERCE</div>
+<div class="icon">🛒</div>
+<h3>E DELGUUR</h3>
+<p>Олон дэлгүүрийн бараа, цахим захиалга,
+төлбөр болон хүргэлтийн платформ.</p>
+<span class="status">Prototype / DEMO</span>
+<a class="btn" href="#" onclick="return unavailable()">DEMO үзэх ↗</a>
+</div>
+
+<div class="card">
+<div class="number">06 / EDUCATION</div>
+<div class="icon">🌐</div>
+<h3>T LANGUAGE</h3>
+<p>Видео контентыг хэрэглэгчийн сонгосон
+сурах хэл рүү AI-аар орчуулах платформ.</p>
+<span class="status">Prototype / DEMO</span>
+<a class="btn" href="#" onclick="return unavailable()">DEMO үзэх ↗</a>
+</div>
+
+</section>
+</main>
+
+<footer>
+<strong class="gold">ИХ ЗАЯАТ ХУВЬСАЛ ХХК</strong><br>
+ONE COMPANY · SIX INNOVATIONS<br>
+© 2026 All Rights Reserved
+</footer>
+
+<script>
+function unavailable(){
+alert("Энэ аппын DEMO холбоосыг удахгүй холбоно.");
+return false;
+}
+</script>
+
+</body>
+</html>
